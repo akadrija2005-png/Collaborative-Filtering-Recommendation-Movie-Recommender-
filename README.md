@@ -1,7 +1,6 @@
 # 🎬 Movie Recommender using Collaborative Filtering
 
-**👩‍💻 Author:** Adrija Kundu  
-**🎓 Course:** CSE, 5th Semester
+**By** Adrija Kundu , CSE , 5th Semester
 
 A movie recommender built on the MovieLens 100K dataset (943 users, 1,682 movies, 100,000 ratings).
 
@@ -76,4 +75,4 @@ SVD improves on the baseline by about 5.7%. Content-based and hybrid lists were 
 
 ## 🗂️ Dataset
 
-MovieLens 100K from GroupLens. F. Maxwell Harper and Joseph A. Konstan (2015), *The MovieLens Datasets: History and Context*, ACM TiiS.
+The project uses Movie_Ratings.xlsx, which has the movies, users and ratings sheets.
